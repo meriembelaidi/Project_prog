@@ -1,0 +1,4 @@
+group,pair,model,experiment,config,seed,best_params,metrics,fit_time_s,predict_time_s,tuning_time_s
+T6-G1,T6VR1-B2,KNeighborsRegressor,scaling,scaler=no scaling; CV=GroupKFold(5) on train; default hyperparameters,42,default,"{'MAE': '291.2866+/-6.4476', 'RMSE': '414.7773+/-8.2863', 'R2': '0.5778+/-0.0325'}",0.04257497787475586,0.010937643051147462,
+T6-G1,T6VR1-B2,KNeighborsRegressor,scaling,scaler=StandardScaler; CV=GroupKFold(5) on train; default hyperparameters,42,default,"{'MAE': '225.3569+/-7.5386', 'RMSE': '339.7924+/-12.3000', 'R2': '0.7162+/-0.0285'}",0.021759939193725587,0.022133636474609374,
+T6-G1,T6VR1-B2,KNeighborsRegressor,scaling,scaler=MinMaxScaler; CV=GroupKFold(5) on train; default hyperparameters,42,default,"{'MAE': '224.6662+/-7.4888', 'RMSE': '347.6691+/-14.4869', 'R2': '0.7028+/-0.0318'}",0.0515902042388916,0.029222488403320312,
